@@ -5,7 +5,7 @@ import (
 	"encoding/hex"
 	"net/netip"
 
-	"github.com/xtls/xray-core/common/protocol"
+	"github.com/luoluodaduan/xray-core/common/protocol"
 	"google.golang.org/protobuf/proto"
 )
 
