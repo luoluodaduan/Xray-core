@@ -7,11 +7,11 @@ import (
 	"sync"
 	"time"
 
+	"github.com/luoluodaduan/xray-core/app/routing"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	commongeodata "github.com/luoluodaduan/xray-core/common/geodata"
+	"github.com/luoluodaduan/xray-core/common/platform/filesystem"
 	"github.com/robfig/cron/v3"
-	"github.com/xtls/xray-core/app/routing"
-	"github.com/xtls/xray-core/common/errors"
-	commongeodata "github.com/xtls/xray-core/common/geodata"
-	"github.com/xtls/xray-core/common/platform/filesystem"
 )
 
 type Instance struct {

@@ -5,9 +5,9 @@ import (
 	"encoding/json"
 	"strings"
 
-	"github.com/xtls/xray-core/app/dns/fakedns"
-	"github.com/xtls/xray-core/app/dns/types"
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/app/dns/fakedns"
+	"github.com/luoluodaduan/xray-core/app/dns/types"
+	"github.com/luoluodaduan/xray-core/common/errors"
 )
 
 type FakeDNSPoolElementConfig struct {

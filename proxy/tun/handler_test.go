@@ -8,13 +8,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/app/dns/localdns"
-	"github.com/xtls/xray-core/app/policy"
-	proxyman "github.com/xtls/xray-core/app/proxyman/inbound"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/buf"
-	xnet "github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/core/runtime"
+	"github.com/luoluodaduan/xray-core/app/dns/localdns"
+	"github.com/luoluodaduan/xray-core/app/policy"
+	proxyman "github.com/luoluodaduan/xray-core/app/proxyman/inbound"
+	"github.com/luoluodaduan/xray-core/common"
+	"github.com/luoluodaduan/xray-core/common/buf"
+	xnet "github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/core/runtime"
 )
 
 type testCounter struct {

@@ -6,15 +6,15 @@ import (
 	"context"
 	"net/netip"
 
-	appdns "github.com/xtls/xray-core/app/dns"
-	"github.com/xtls/xray-core/app/dns/localdns"
-	routingsession "github.com/xtls/xray-core/app/router/session"
-	"github.com/xtls/xray-core/common/errors"
-	xnet "github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/core/runtime"
-	"github.com/xtls/xray-core/proxy/dns"
+	appdns "github.com/luoluodaduan/xray-core/app/dns"
+	"github.com/luoluodaduan/xray-core/app/dns/localdns"
+	routingsession "github.com/luoluodaduan/xray-core/app/router/session"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	xnet "github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/serial"
+	"github.com/luoluodaduan/xray-core/common/session"
+	"github.com/luoluodaduan/xray-core/core/runtime"
+	"github.com/luoluodaduan/xray-core/proxy/dns"
 )
 
 // probeSourcePort is a representative client port for the routing probe. A real

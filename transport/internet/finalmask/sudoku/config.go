@@ -3,8 +3,8 @@ package sudoku
 import (
 	"context"
 
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/transport/internet"
 )
 
 // Sudoku in finalmask mode is a pure appearance transform with no standalone handshake.
