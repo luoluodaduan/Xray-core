@@ -8,7 +8,7 @@ import (
 	"go.yaml.in/yaml/v3"
 	"github.com/pelletier/go-toml/v2"
 	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/core"
+	"github.com/xtls/xray-core/core/configpb"
 	"github.com/xtls/xray-core/infra/conf"
 	json_reader "github.com/xtls/xray-core/infra/conf/json"
 )
@@ -89,7 +89,7 @@ func DecodeJSONConfigStrict(reader io.Reader) (*conf.Config, error) {
 	return jsonConfig, nil
 }
 
-func LoadJSONConfig(reader io.Reader) (*core.Config, error) {
+func LoadJSONConfig(reader io.Reader) (*configpb.Config, error) {
 	jsonConfig, err := DecodeJSONConfig(reader)
 	if err != nil {
 		return nil, err
@@ -124,7 +124,7 @@ func DecodeTOMLConfig(reader io.Reader) (*conf.Config, error) {
 	return DecodeJSONConfig(bytes.NewReader(jsonFile))
 }
 
-func LoadTOMLConfig(reader io.Reader) (*core.Config, error) {
+func LoadTOMLConfig(reader io.Reader) (*configpb.Config, error) {
 	tomlConfig, err := DecodeTOMLConfig(reader)
 	if err != nil {
 		return nil, err
@@ -159,7 +159,7 @@ func DecodeYAMLConfig(reader io.Reader) (*conf.Config, error) {
 	return DecodeJSONConfig(bytes.NewReader(jsonFile))
 }
 
-func LoadYAMLConfig(reader io.Reader) (*core.Config, error) {
+func LoadYAMLConfig(reader io.Reader) (*configpb.Config, error) {
 	yamlConfig, err := DecodeYAMLConfig(reader)
 	if err != nil {
 		return nil, err
