@@ -8,15 +8,15 @@ import (
 	"sync/atomic"
 	"time"
 
-	dns_feature "github.com/xtls/xray-core/app/dns/types"
-	"github.com/xtls/xray-core/app/routing"
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/net/cnc"
-	"github.com/xtls/xray-core/common/protocol/dns"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/transport/internet"
+	dns_feature "github.com/luoluodaduan/xray-core/app/dns/types"
+	"github.com/luoluodaduan/xray-core/app/routing"
+	"github.com/luoluodaduan/xray-core/common/buf"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/net/cnc"
+	"github.com/luoluodaduan/xray-core/common/protocol/dns"
+	"github.com/luoluodaduan/xray-core/common/session"
+	"github.com/luoluodaduan/xray-core/transport/internet"
 )
 
 // TCPNameServer implemented DNS over TCP (RFC7766).

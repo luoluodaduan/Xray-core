@@ -10,10 +10,10 @@ import (
 	"sync"
 	"time"
 
+	"github.com/luoluodaduan/xray-core/common"
+	xctx "github.com/luoluodaduan/xray-core/common/ctx"
+	"github.com/luoluodaduan/xray-core/common/errors"
 	"github.com/pion/stun/v3"
-	"github.com/xtls/xray-core/common"
-	xctx "github.com/xtls/xray-core/common/ctx"
-	"github.com/xtls/xray-core/common/errors"
 )
 
 type realmConnClient struct {

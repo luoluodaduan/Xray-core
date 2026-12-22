@@ -6,13 +6,13 @@ import (
 	"sync"
 	"sync/atomic"
 
-	"github.com/xtls/xray-core/app/dns/types"
-	"github.com/xtls/xray-core/app/observatory"
-	"github.com/xtls/xray-core/app/outbound"
-	"github.com/xtls/xray-core/app/routing"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/serial"
+	"github.com/luoluodaduan/xray-core/app/dns/types"
+	"github.com/luoluodaduan/xray-core/app/observatory"
+	"github.com/luoluodaduan/xray-core/app/outbound"
+	"github.com/luoluodaduan/xray-core/app/routing"
+	"github.com/luoluodaduan/xray-core/common"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/serial"
 )
 
 // Router selects an outbound handler for a request. Its zero value disables routing rules.

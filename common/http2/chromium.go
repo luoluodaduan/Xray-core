@@ -1,8 +1,8 @@
 package http2
 
 import (
-	"github.com/xtls/xray-core/common/http2/httpcommon"
-	"github.com/xtls/xray-core/common/http2/httpsfv"
+	"github.com/luoluodaduan/xray-core/common/http2/httpcommon"
+	"github.com/luoluodaduan/xray-core/common/http2/httpsfv"
 )
 
 // Browser is whose HTTP/2 a client looks like, that of Go by default.

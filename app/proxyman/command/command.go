@@ -3,14 +3,14 @@ package command
 import (
 	"context"
 
-	"github.com/xtls/xray-core/app/commander"
-	"github.com/xtls/xray-core/app/outbound"
-	"github.com/xtls/xray-core/app/proxyman/inbound"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/core/configpb"
-	"github.com/xtls/xray-core/core/runtime"
-	"github.com/xtls/xray-core/proxy"
+	"github.com/luoluodaduan/xray-core/app/commander"
+	"github.com/luoluodaduan/xray-core/app/outbound"
+	"github.com/luoluodaduan/xray-core/app/proxyman/inbound"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/protocol"
+	"github.com/luoluodaduan/xray-core/core/configpb"
+	"github.com/luoluodaduan/xray-core/core/runtime"
+	"github.com/luoluodaduan/xray-core/proxy"
 	grpc "google.golang.org/grpc"
 )
 

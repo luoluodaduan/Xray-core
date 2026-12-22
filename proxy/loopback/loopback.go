@@ -3,12 +3,12 @@ package loopback
 import (
 	"context"
 
-	proxyman "github.com/xtls/xray-core/app/proxyman"
-	"github.com/xtls/xray-core/app/routing"
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/core/runtime"
+	proxyman "github.com/luoluodaduan/xray-core/app/proxyman"
+	"github.com/luoluodaduan/xray-core/app/routing"
+	"github.com/luoluodaduan/xray-core/common/buf"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/session"
+	"github.com/luoluodaduan/xray-core/core/runtime"
 )
 
 type Loopback struct {

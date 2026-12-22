@@ -9,12 +9,12 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/app/proxyman/outbound"
-	"github.com/xtls/xray-core/common/http2"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/protocol/tls/cert"
-	"github.com/xtls/xray-core/transport/internet/stat"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/luoluodaduan/xray-core/app/proxyman/outbound"
+	"github.com/luoluodaduan/xray-core/common/http2"
+	"github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/protocol/tls/cert"
+	"github.com/luoluodaduan/xray-core/transport/internet/stat"
+	"github.com/luoluodaduan/xray-core/transport/internet/tls"
 	"golang.org/x/net/http2/hpack"
 )
 

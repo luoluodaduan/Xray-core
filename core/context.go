@@ -3,7 +3,7 @@ package core
 import (
 	"context"
 
-	xruntime "github.com/xtls/xray-core/core/runtime"
+	xruntime "github.com/luoluodaduan/xray-core/core/runtime"
 )
 
 // FromContext returns the Xray instance carried by ctx.

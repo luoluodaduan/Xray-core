@@ -6,7 +6,7 @@ import (
 	"net"
 	"sync"
 
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/luoluodaduan/xray-core/transport/internet"
 )
 
 const ioBufferSize = 32 * 1024

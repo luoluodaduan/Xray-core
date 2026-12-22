@@ -1,8 +1,8 @@
 package conf
 
 import (
-	"github.com/xtls/xray-core/app/version"
-	coreversion "github.com/xtls/xray-core/common/version"
+	"github.com/luoluodaduan/xray-core/app/version"
+	coreversion "github.com/luoluodaduan/xray-core/common/version"
 )
 
 type VersionConfig struct {

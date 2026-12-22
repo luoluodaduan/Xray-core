@@ -6,9 +6,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/app/stats"
-	. "github.com/xtls/xray-core/app/stats"
-	"github.com/xtls/xray-core/common"
+	"github.com/luoluodaduan/xray-core/app/stats"
+	. "github.com/luoluodaduan/xray-core/app/stats"
+	"github.com/luoluodaduan/xray-core/common"
 )
 
 func TestStatsChannel(t *testing.T) {

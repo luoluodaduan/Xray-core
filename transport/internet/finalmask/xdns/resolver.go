@@ -5,7 +5,7 @@ import (
 	"errors"
 	"net"
 
-	"github.com/xtls/xray-core/transport/internet"
+	"github.com/luoluodaduan/xray-core/transport/internet"
 )
 
 type Resolver interface {

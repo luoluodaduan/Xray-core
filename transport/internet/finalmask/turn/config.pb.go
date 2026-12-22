@@ -7,11 +7,12 @@
 package turn
 
 import (
-	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
-	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
 	sync "sync"
 	unsafe "unsafe"
+
+	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
+	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 )
 
 const (
@@ -171,8 +172,8 @@ const file_transport_internet_finalmask_turn_config_proto_rawDesc = "" +
 	"\atimeout\x18\x02 \x01(\x03R\atimeout\x12\x1a\n" +
 	"\blifetime\x18\x03 \x01(\x03R\blifetime\x12\x12\n" +
 	"\x04idle\x18\x04 \x01(\x03R\x04idle\x120\n" +
-	"\x14disable_channel_bind\x18\x05 \x01(\bR\x12disableChannelBindB\x94\x01\n" +
-	"*com.xray.transport.internet.finalmask.turnP\x01Z;github.com/xtls/xray-core/transport/internet/finalmask/turn\xaa\x02&Xray.Transport.Internet.Finalmask.Turnb\x06proto3"
+	"\x14disable_channel_bind\x18\x05 \x01(\bR\x12disableChannelBindB\x9c\x01\n" +
+	"*com.xray.transport.internet.finalmask.turnP\x01ZCgithub.com/luoluodaduan/xray-core/transport/internet/finalmask/turn\xaa\x02&Xray.Transport.Internet.Finalmask.Turnb\x06proto3"
 
 var (
 	file_transport_internet_finalmask_turn_config_proto_rawDescOnce sync.Once

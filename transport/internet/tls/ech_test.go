@@ -9,8 +9,8 @@ import (
 	"sync"
 	"testing"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/http2"
+	"github.com/luoluodaduan/xray-core/common"
+	"github.com/luoluodaduan/xray-core/common/http2"
 )
 
 func TestECHDial(t *testing.T) {

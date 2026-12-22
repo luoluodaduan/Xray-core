@@ -1,7 +1,7 @@
 package dns
 
 import (
-	"github.com/xtls/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/net"
 )
 
 type FakeDNSEngine interface {

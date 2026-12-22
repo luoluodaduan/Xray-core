@@ -3,7 +3,7 @@ package stats
 import (
 	"context"
 
-	"github.com/xtls/xray-core/common"
+	"github.com/luoluodaduan/xray-core/common"
 )
 
 // Counter is the interface for stats counters.

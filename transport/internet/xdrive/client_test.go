@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/common/http2"
-	"github.com/xtls/xray-core/common/protocol/tls/cert"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/luoluodaduan/xray-core/common/http2"
+	"github.com/luoluodaduan/xray-core/common/protocol/tls/cert"
+	"github.com/luoluodaduan/xray-core/transport/internet"
+	"github.com/luoluodaduan/xray-core/transport/internet/tls"
 )
 
 func TestServiceClientChromium(t *testing.T) {

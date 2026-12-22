@@ -21,7 +21,7 @@ import (
 	"sync"
 	"time"
 
-	xerrors "github.com/xtls/xray-core/common/errors"
+	xerrors "github.com/luoluodaduan/xray-core/common/errors"
 )
 
 const (

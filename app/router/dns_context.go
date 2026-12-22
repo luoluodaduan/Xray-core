@@ -3,11 +3,11 @@ package router
 import (
 	"context"
 
-	dns "github.com/xtls/xray-core/app/dns/types"
-	routing_session "github.com/xtls/xray-core/app/router/session"
-	"github.com/xtls/xray-core/app/routing"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
+	dns "github.com/luoluodaduan/xray-core/app/dns/types"
+	routing_session "github.com/luoluodaduan/xray-core/app/router/session"
+	"github.com/luoluodaduan/xray-core/app/routing"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/net"
 )
 
 // ResolvableContext is an implementation of routing.Context, with domain resolving capability.
