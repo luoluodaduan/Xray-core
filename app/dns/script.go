@@ -4,12 +4,12 @@ import (
 	"context"
 	"time"
 
-	"github.com/xtls/xray-core/app/dns/types"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/geodata"
-	"github.com/xtls/xray-core/common/log"
-	xlua "github.com/xtls/xray-core/common/lua"
-	"github.com/xtls/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/app/dns/types"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/geodata"
+	"github.com/luoluodaduan/xray-core/common/log"
+	xlua "github.com/luoluodaduan/xray-core/common/lua"
+	"github.com/luoluodaduan/xray-core/common/net"
 	lua "github.com/yuin/gopher-lua"
 )
 

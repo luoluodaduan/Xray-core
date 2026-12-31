@@ -6,8 +6,8 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/luoluodaduan/xray-core/common/errors"
 	"github.com/pion/stun/v3"
-	"github.com/xtls/xray-core/common/errors"
 )
 
 const (

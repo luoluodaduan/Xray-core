@@ -12,7 +12,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/common/buf"
+	"github.com/luoluodaduan/xray-core/common/buf"
 )
 
 func TestEcho(t *testing.T) {

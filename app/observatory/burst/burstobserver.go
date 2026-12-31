@@ -4,10 +4,10 @@ import (
 	"context"
 	"sync"
 
-	"github.com/xtls/xray-core/app/observatory"
-	"github.com/xtls/xray-core/app/outbound"
-	"github.com/xtls/xray-core/app/routing"
-	"github.com/xtls/xray-core/common/signal/done"
+	"github.com/luoluodaduan/xray-core/app/observatory"
+	"github.com/luoluodaduan/xray-core/app/outbound"
+	"github.com/luoluodaduan/xray-core/app/routing"
+	"github.com/luoluodaduan/xray-core/common/signal/done"
 	"google.golang.org/protobuf/proto"
 )
 

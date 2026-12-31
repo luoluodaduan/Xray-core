@@ -6,10 +6,10 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/xtls/xray-core/app/outbound"
-	"github.com/xtls/xray-core/app/proxyman"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/app/outbound"
+	"github.com/luoluodaduan/xray-core/app/proxyman"
+	"github.com/luoluodaduan/xray-core/common"
+	"github.com/luoluodaduan/xray-core/common/errors"
 )
 
 // Manager is to manage all outbound handlers.

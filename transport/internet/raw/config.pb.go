@@ -7,12 +7,13 @@
 package raw
 
 import (
-	serial "github.com/xtls/xray-core/common/serial"
-	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
-	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
 	sync "sync"
 	unsafe "unsafe"
+
+	serial "github.com/luoluodaduan/xray-core/common/serial"
+	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
+	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 )
 
 const (
@@ -81,8 +82,8 @@ const file_transport_internet_raw_config_proto_rawDesc = "" +
 	"#transport/internet/raw/config.proto\x12\x1bxray.transport.internet.raw\x1a!common/serial/typed_message.proto\"\x8d\x01\n" +
 	"\x06Config\x12I\n" +
 	"\x0fheader_settings\x18\x02 \x01(\v2 .xray.common.serial.TypedMessageR\x0eheaderSettings\x122\n" +
-	"\x15accept_proxy_protocol\x18\x03 \x01(\bR\x13acceptProxyProtocolJ\x04\b\x01\x10\x02Bs\n" +
-	"\x1fcom.xray.transport.internet.rawP\x01Z0github.com/xtls/xray-core/transport/internet/raw\xaa\x02\x1bXray.Transport.Internet.Rawb\x06proto3"
+	"\x15accept_proxy_protocol\x18\x03 \x01(\bR\x13acceptProxyProtocolJ\x04\b\x01\x10\x02B{\n" +
+	"\x1fcom.xray.transport.internet.rawP\x01Z8github.com/luoluodaduan/xray-core/transport/internet/raw\xaa\x02\x1bXray.Transport.Internet.Rawb\x06proto3"
 
 var (
 	file_transport_internet_raw_config_proto_rawDescOnce sync.Once

@@ -5,9 +5,9 @@ import (
 	"io"
 	"sync"
 
-	xctx "github.com/xtls/xray-core/common/ctx"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/transport/internet"
+	xctx "github.com/luoluodaduan/xray-core/common/ctx"
+	"github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/transport/internet"
 )
 
 type UDPResolver struct {

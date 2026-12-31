@@ -3,10 +3,10 @@ package command
 import (
 	"context"
 
-	"github.com/xtls/xray-core/app/commander"
-	"github.com/xtls/xray-core/app/log"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/core/runtime"
+	"github.com/luoluodaduan/xray-core/app/commander"
+	"github.com/luoluodaduan/xray-core/app/log"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/core/runtime"
 	grpc "google.golang.org/grpc"
 )
 

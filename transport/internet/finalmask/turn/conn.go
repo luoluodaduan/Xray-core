@@ -7,7 +7,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	xnet "github.com/xtls/xray-core/common/net"
+	xnet "github.com/luoluodaduan/xray-core/common/net"
 )
 
 type conn struct {

@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	featureDNS "github.com/xtls/xray-core/app/dns/types"
-	"github.com/xtls/xray-core/common/net"
+	featureDNS "github.com/luoluodaduan/xray-core/app/dns/types"
+	"github.com/luoluodaduan/xray-core/common/net"
 	lua "github.com/yuin/gopher-lua"
 )
 

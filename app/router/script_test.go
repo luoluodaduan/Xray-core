@@ -9,10 +9,10 @@ import (
 	"sync/atomic"
 	"testing"
 
-	featureDNS "github.com/xtls/xray-core/app/dns/types"
-	"github.com/xtls/xray-core/app/outbound"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/net"
+	featureDNS "github.com/luoluodaduan/xray-core/app/dns/types"
+	"github.com/luoluodaduan/xray-core/app/outbound"
+	"github.com/luoluodaduan/xray-core/common"
+	"github.com/luoluodaduan/xray-core/common/net"
 )
 
 type luaRouteDNSClient struct {

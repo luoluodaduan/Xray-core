@@ -8,13 +8,13 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/app/dispatcher"
-	"github.com/xtls/xray-core/app/metrics"
-	"github.com/xtls/xray-core/app/proxyman"
-	appstats "github.com/xtls/xray-core/app/stats"
-	xnet "github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/serial"
-	"github.com/xtls/xray-core/core"
+	"github.com/luoluodaduan/xray-core/app/dispatcher"
+	"github.com/luoluodaduan/xray-core/app/metrics"
+	"github.com/luoluodaduan/xray-core/app/proxyman"
+	appstats "github.com/luoluodaduan/xray-core/app/stats"
+	xnet "github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/serial"
+	"github.com/luoluodaduan/xray-core/core"
 )
 
 func TestMetricsCanRestartInSameProcess(t *testing.T) {

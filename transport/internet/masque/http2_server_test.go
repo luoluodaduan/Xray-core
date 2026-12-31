@@ -12,9 +12,9 @@ import (
 	"testing"
 	"time"
 
+	xhttp2 "github.com/luoluodaduan/xray-core/common/http2"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	xhttp2 "github.com/xtls/xray-core/common/http2"
 	"golang.org/x/net/http2"
 	"golang.org/x/net/http2/hpack"
 )

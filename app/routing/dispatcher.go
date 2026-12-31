@@ -3,8 +3,8 @@ package routing
 import (
 	"context"
 
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/buf"
+	"github.com/luoluodaduan/xray-core/common/net"
 )
 
 // Dispatcher dispatches inbound requests to outbound handlers based on rules.

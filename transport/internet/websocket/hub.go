@@ -11,12 +11,12 @@ import (
 	"sync"
 	"time"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/net"
-	http_proto "github.com/xtls/xray-core/common/protocol/http"
-	"github.com/xtls/xray-core/common/websocket"
-	"github.com/xtls/xray-core/transport/internet"
-	v2tls "github.com/xtls/xray-core/transport/internet/tls"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/net"
+	http_proto "github.com/luoluodaduan/xray-core/common/protocol/http"
+	"github.com/luoluodaduan/xray-core/common/websocket"
+	"github.com/luoluodaduan/xray-core/transport/internet"
+	v2tls "github.com/luoluodaduan/xray-core/transport/internet/tls"
 )
 
 type requestHandler struct {

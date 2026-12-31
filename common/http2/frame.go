@@ -15,7 +15,7 @@ import (
 	"strings"
 	"sync"
 
-	"github.com/xtls/xray-core/common/http2/httpsfv"
+	"github.com/luoluodaduan/xray-core/common/http2/httpsfv"
 	"golang.org/x/net/http/httpguts"
 	"golang.org/x/net/http2/hpack"
 )

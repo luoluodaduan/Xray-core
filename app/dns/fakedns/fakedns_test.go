@@ -4,11 +4,11 @@ import (
 	"strconv"
 	"testing"
 
+	"github.com/luoluodaduan/xray-core/app/dns/types"
+	"github.com/luoluodaduan/xray-core/common"
+	"github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/uuid"
 	"github.com/stretchr/testify/assert"
-	"github.com/xtls/xray-core/app/dns/types"
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/uuid"
 	"golang.org/x/sync/errgroup"
 )
 

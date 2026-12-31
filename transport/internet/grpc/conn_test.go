@@ -6,8 +6,8 @@ import (
 	"testing"
 	"testing/iotest"
 
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/pipe"
+	"github.com/luoluodaduan/xray-core/common/buf"
+	"github.com/luoluodaduan/xray-core/common/pipe"
 )
 
 func TestMessages(t *testing.T) {

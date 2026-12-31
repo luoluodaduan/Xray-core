@@ -15,7 +15,7 @@ import (
 	"sync"
 	"time"
 
-	xctx "github.com/xtls/xray-core/common/ctx"
+	xctx "github.com/luoluodaduan/xray-core/common/ctx"
 )
 
 type clientConn struct {

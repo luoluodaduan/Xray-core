@@ -7,12 +7,13 @@
 package vless
 
 import (
-	proxyman "github.com/xtls/xray-core/app/proxyman"
-	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
-	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
 	sync "sync"
 	unsafe "unsafe"
+
+	proxyman "github.com/luoluodaduan/xray-core/app/proxyman"
+	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
+	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 )
 
 const (
@@ -285,8 +286,8 @@ const file_proxy_vless_account_proto_rawDesc = "" +
 	"\x11xudpMaxInnerConns\x18\x02 \x01(\x05R\x11xudpMaxInnerConns\x12(\n" +
 	"\x0fxudpProxyUDP443\x18\x03 \x01(\tR\x0fxudpProxyUDP443\x12$\n" +
 	"\rmaxReuseTimes\x18\x04 \x01(\x05R\rmaxReuseTimes\x12,\n" +
-	"\x11xudpMaxReuseTimes\x18\x05 \x01(\x05R\x11xudpMaxReuseTimesBR\n" +
-	"\x14com.xray.proxy.vlessP\x01Z%github.com/xtls/xray-core/proxy/vless\xaa\x02\x10Xray.Proxy.Vlessb\x06proto3"
+	"\x11xudpMaxReuseTimes\x18\x05 \x01(\x05R\x11xudpMaxReuseTimesBZ\n" +
+	"\x14com.xray.proxy.vlessP\x01Z-github.com/luoluodaduan/xray-core/proxy/vless\xaa\x02\x10Xray.Proxy.Vlessb\x06proto3"
 
 var (
 	file_proxy_vless_account_proto_rawDescOnce sync.Once

@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/common/buf"
+	"github.com/luoluodaduan/xray-core/common/buf"
 )
 
 func testKey(s string) []byte { return []byte(s) }

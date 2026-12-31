@@ -9,10 +9,10 @@ import (
 	"net/http"
 	"sync"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/platform"
-	"github.com/xtls/xray-core/common/uuid"
-	"github.com/xtls/xray-core/common/websocket"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/platform"
+	"github.com/luoluodaduan/xray-core/common/uuid"
+	"github.com/luoluodaduan/xray-core/common/websocket"
 )
 
 //go:embed dialer.html

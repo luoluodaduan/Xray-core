@@ -7,11 +7,12 @@
 package tsudoku
 
 import (
-	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
-	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
 	sync "sync"
 	unsafe "unsafe"
+
+	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
+	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 )
 
 const (
@@ -92,8 +93,8 @@ const file_transport_internet_finalmask_tsudoku_config_proto_rawDesc = "" +
 	"\x03key\x18\x01 \x01(\fR\x03key\x12!\n" +
 	"\fpadding_rate\x18\x02 \x01(\x01R\vpaddingRate\x12\x1f\n" +
 	"\vlow_entropy\x18\x03 \x01(\bR\n" +
-	"lowEntropyB\x9d\x01\n" +
-	"-com.xray.transport.internet.finalmask.tsudokuP\x01Z>github.com/xtls/xray-core/transport/internet/finalmask/tsudoku\xaa\x02)Xray.Transport.Internet.Finalmask.Tsudokub\x06proto3"
+	"lowEntropyB\xa5\x01\n" +
+	"-com.xray.transport.internet.finalmask.tsudokuP\x01ZFgithub.com/luoluodaduan/xray-core/transport/internet/finalmask/tsudoku\xaa\x02)Xray.Transport.Internet.Finalmask.Tsudokub\x06proto3"
 
 var (
 	file_transport_internet_finalmask_tsudoku_config_proto_rawDescOnce sync.Once

@@ -5,8 +5,8 @@ import (
 	"math/rand"
 	"time"
 
-	"github.com/xtls/xray-core/common/protocol"
-	"github.com/xtls/xray-core/proxy/hysteria/account"
+	"github.com/luoluodaduan/xray-core/common/protocol"
+	"github.com/luoluodaduan/xray-core/proxy/hysteria/account"
 )
 
 const (

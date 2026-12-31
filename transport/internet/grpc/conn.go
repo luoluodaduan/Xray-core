@@ -4,9 +4,9 @@ import (
 	"bufio"
 	"encoding/binary"
 
-	"github.com/xtls/xray-core/common/buf"
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/pipe"
+	"github.com/luoluodaduan/xray-core/common/buf"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/pipe"
 )
 
 // A gRPC message is a byte for compression, 4 bytes of length and one of these in protobuf:

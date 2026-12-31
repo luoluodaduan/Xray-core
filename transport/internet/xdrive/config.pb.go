@@ -7,12 +7,13 @@
 package xdrive
 
 import (
-	splithttp "github.com/xtls/xray-core/transport/internet/splithttp"
-	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
-	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	reflect "reflect"
 	sync "sync"
 	unsafe "unsafe"
+
+	splithttp "github.com/luoluodaduan/xray-core/transport/internet/splithttp"
+	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
+	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 )
 
 const (
@@ -365,7 +366,7 @@ const file_transport_internet_xdrive_config_proto_rawDesc = "" +
 	"\x12_auto_create_table\":\n" +
 	"\bS3Config\x12\x16\n" +
 	"\x06region\x18\x02 \x01(\tR\x06region\x12\x16\n" +
-	"\x06prefix\x18\x05 \x01(\tR\x06prefixB5Z3github.com/xtls/xray-core/transport/internet/xdriveb\x06proto3"
+	"\x06prefix\x18\x05 \x01(\tR\x06prefixB=Z;github.com/luoluodaduan/xray-core/transport/internet/xdriveb\x06proto3"
 
 var (
 	file_transport_internet_xdrive_config_proto_rawDescOnce sync.Once

@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/session"
+	"github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/session"
 )
 
 func TestAvoidDarwinTunUDPPort(t *testing.T) {

@@ -5,9 +5,9 @@ import (
 	"net"
 	"time"
 
-	"github.com/xtls/xray-core/common"
-	"github.com/xtls/xray-core/common/task"
-	"github.com/xtls/xray-core/common/websocket"
+	"github.com/luoluodaduan/xray-core/common"
+	"github.com/luoluodaduan/xray-core/common/task"
+	"github.com/luoluodaduan/xray-core/common/websocket"
 )
 
 // connection is a WebSocket connection with a "virtual" remote address, which may come from X-Forwarded-For,

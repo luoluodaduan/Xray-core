@@ -12,17 +12,17 @@ import (
 	"testing"
 	"time"
 
-	"github.com/xtls/xray-core/common/net"
-	"github.com/xtls/xray-core/common/session"
-	"github.com/xtls/xray-core/infra/conf"
-	"github.com/xtls/xray-core/transport/internet"
-	"github.com/xtls/xray-core/transport/internet/finalmask/header/custom"
-	"github.com/xtls/xray-core/transport/internet/finalmask/mkcp/aes128gcm"
-	"github.com/xtls/xray-core/transport/internet/finalmask/mkcp/header"
-	"github.com/xtls/xray-core/transport/internet/finalmask/mkcp/original"
-	"github.com/xtls/xray-core/transport/internet/finalmask/noise"
-	"github.com/xtls/xray-core/transport/internet/finalmask/salamander"
-	"github.com/xtls/xray-core/transport/internet/finalmask/tsudoku"
+	"github.com/luoluodaduan/xray-core/common/net"
+	"github.com/luoluodaduan/xray-core/common/session"
+	"github.com/luoluodaduan/xray-core/infra/conf"
+	"github.com/luoluodaduan/xray-core/transport/internet"
+	"github.com/luoluodaduan/xray-core/transport/internet/finalmask/header/custom"
+	"github.com/luoluodaduan/xray-core/transport/internet/finalmask/mkcp/aes128gcm"
+	"github.com/luoluodaduan/xray-core/transport/internet/finalmask/mkcp/header"
+	"github.com/luoluodaduan/xray-core/transport/internet/finalmask/mkcp/original"
+	"github.com/luoluodaduan/xray-core/transport/internet/finalmask/noise"
+	"github.com/luoluodaduan/xray-core/transport/internet/finalmask/salamander"
+	"github.com/luoluodaduan/xray-core/transport/internet/finalmask/tsudoku"
 )
 
 func mustSendRecv(

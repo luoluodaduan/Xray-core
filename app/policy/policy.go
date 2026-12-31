@@ -6,7 +6,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/xtls/xray-core/common/platform"
+	"github.com/luoluodaduan/xray-core/common/platform"
 )
 
 // Timeout contains limits for connection timeout.

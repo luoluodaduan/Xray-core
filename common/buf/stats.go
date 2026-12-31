@@ -1,6 +1,6 @@
 package buf
 
-import "github.com/xtls/xray-core/common"
+import "github.com/luoluodaduan/xray-core/common"
 
 // SizeStatWriter counts bytes passed to Writer.
 type SizeStatWriter struct {

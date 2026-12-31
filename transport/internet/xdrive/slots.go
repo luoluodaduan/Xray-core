@@ -19,8 +19,8 @@ import (
 
 	"golang.org/x/sync/semaphore"
 
-	"github.com/xtls/xray-core/common/errors"
-	"github.com/xtls/xray-core/common/signal"
+	"github.com/luoluodaduan/xray-core/common/errors"
+	"github.com/luoluodaduan/xray-core/common/signal"
 )
 
 const (
